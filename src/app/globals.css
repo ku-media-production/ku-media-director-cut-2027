@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #060608;
+  --color-foreground: #fafafa;
+
+  --color-obsidian-950: #060608;
+  --color-obsidian-900: #0c0c10;
+  --color-obsidian-800: #14141b;
+  --color-obsidian-700: #1e1e28;
+
+  --color-crimson-300: #fda4af;
+  --color-crimson-400: #ff4d6d;
+  --color-crimson-500: #ef233c;
+  --color-crimson-600: #d90429;
+  --color-crimson-700: #a4031f;
+  --color-crimson-900: #4a0410;
+  --color-crimson-950: #240208;
+
+  --font-sans: var(--font-sans-thai), system-ui, sans-serif;
+  --font-display: var(--font-display), var(--font-sans-thai), sans-serif;
+  --font-hand: var(--font-handwriting-th), var(--font-handwriting-en), cursive;
+  --font-hand-en: var(--font-handwriting-en), var(--font-handwriting-th), cursive;
+  --font-mono: var(--font-mono-code), ui-monospace, monospace;
+}
+
+html,
+body {
+  background-color: #060608;
+  color: #fafafa;
+}
+
+/* Custom Cinema Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060608;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b080e;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d90429;
+}
+
+/* Lightweight Subtle Analog 35mm Film Grain (no full-screen blend pass) */
+.film-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.032) 1px, transparent 0);
+  background-size: 3px 3px;
+}
+
+/* GPU-free Ambient Crimson Glow using pure CSS radial-gradient instead of blur-[130px] */
+.ambient-crimson-glow {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(217, 4, 41, 0.16) 0%,
+    rgba(217, 4, 41, 0.06) 42%,
+    transparent 72%
+  );
+}
+
+.ambient-crimson-glow-soft {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(164, 3, 31, 0.15) 0%,
+    rgba(164, 3, 31, 0.05) 45%,
+    transparent 72%
+  );
+}
+
+/* Defer off-screen layout & paint for below-the-fold sections */
+.cinema-section-defer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 760px;
+}
+
+/* Repeating Film Sprocket Holes */
+.film-sprockets-x {
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0px,
+    transparent 10px,
+    rgba(255, 255, 255, 0.16) 10px,
+    rgba(255, 255, 255, 0.16) 24px,
+    transparent 24px,
+    transparent 36px
+  );
+}
+
+.film-sprockets-x-red {
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0px,
+    transparent 10px,
+    rgba(217, 4, 41, 0.45) 10px,
+    rgba(217, 4, 41, 0.45) 24px,
+    transparent 24px,
+    transparent 36px
+  );
+}
+
+.crimson-glow-text {
+  text-shadow:
+    0 0 24px rgba(217, 4, 41, 0.45),
+    0 0 60px rgba(217, 4, 41, 0.2);
+}
+
+.cinema-vignette {
+  background: radial-gradient(
+    ellipse at center,
+    transparent 35%,
+    rgba(6, 6, 8, 0.72) 85%,
+    #060608 100%
+  );
+}

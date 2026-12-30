@@ -1,0 +1,23 @@
+[
+  {
+    "id": "facebook",
+    "platform": "Facebook",
+    "handle": "KU Media Production",
+    "url": "https://www.facebook.com/search/top?q=KU%20Media%20Production",
+    "description": "อัปเดตข่าวสาร ประกาศลิงก์ลงทะเบียน และภาพบรรยากาศงาน"
+  },
+  {
+    "id": "instagram",
+    "platform": "Instagram",
+    "handle": "@kumedia.official",
+    "url": "https://www.instagram.com/kumedia.official",
+    "description": "เบื้องหลังการผลิต สตอรี่อัปเดต และโปสเตอร์ประชาสัมพันธ์"
+  },
+  {
+    "id": "tiktok",
+    "platform": "TikTok",
+    "handle": "@kumedia.official",
+    "url": "https://www.tiktok.com/@kumedia.official",
+    "description": "คลิปทีเซอร์ สัมภาษณ์สั้น และคอนเทนต์พิเศษก่อนวันฉายจริง"
+  }
+]
