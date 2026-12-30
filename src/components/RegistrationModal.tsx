@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import { AnimatePresence, m } from "framer-motion";
-import { Calendar, Clock, ExternalLink, MapPin, Ticket, X } from "lucide-react";
+import { FlaticonIcon } from "./FlaticonIcon";
 import { EVENT_CONFIG, SOCIAL_LINKS } from "@/data/eventData";
 
 interface RegistrationModalProps {
@@ -51,7 +51,7 @@ export default function RegistrationModal({
               className="flex items-center justify-between border-b border-dashed border-white/20 px-6 py-4"
             >
               <div className="flex items-center gap-2.5">
-                <Ticket className="h-4 w-4 text-crimson-400" />
+                <FlaticonIcon name="fi-rr-ticket" className="text-sm text-crimson-400" />
                 <span className="font-mono text-xs tracking-[0.25em] text-crimson-300 uppercase">
                   ADMIT ONE // FREE ENTRY
                 </span>
@@ -62,7 +62,7 @@ export default function RegistrationModal({
                 className="rounded-sm p-1 text-zinc-400 transition hover:bg-white/10 hover:text-white cursor-pointer"
                 aria-label="ปิดหน้าต่าง"
               >
-                <X className="h-5 w-5" />
+                <FlaticonIcon name="fi-rr-cross-small" className="text-xl" />
               </button>
             </div>
 
@@ -84,17 +84,17 @@ export default function RegistrationModal({
 
               <div className="space-y-2.5 rounded-sm border border-white/10 bg-white/[0.03] p-4 text-sm text-zinc-200">
                 <div className="flex items-center gap-3">
-                  <Calendar className="h-4 w-4 shrink-0 text-crimson-400" />
+                  <FlaticonIcon name="fi-rr-calendar" className="text-sm shrink-0 text-crimson-400" />
                   <span>{EVENT_CONFIG.dateRangeTh}</span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <Clock className="h-4 w-4 shrink-0 text-crimson-400" />
+                  <FlaticonIcon name="fi-rr-clock" className="text-sm shrink-0 text-crimson-400" />
                   <span>
                     {EVENT_CONFIG.timeRange} (เปิดลงทะเบียนหน้างาน 16.00 น.)
                   </span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <MapPin className="h-4 w-4 shrink-0 text-crimson-400" />
+                  <FlaticonIcon name="fi-rr-marker" className="text-sm shrink-0 text-crimson-400" />
                   <span>{EVENT_CONFIG.venueTh}</span>
                 </div>
               </div>
@@ -117,7 +117,10 @@ export default function RegistrationModal({
                       className="flex items-center justify-between rounded-sm border border-white/12 bg-white/[0.04] px-3 py-2.5 text-xs font-medium text-white transition hover:border-crimson-500 hover:bg-crimson-600/20"
                     >
                       <span>{social.platform}</span>
-                      <ExternalLink className="h-3.5 w-3.5 text-crimson-400" />
+                      <FlaticonIcon
+                        name="fi-rr-arrow-up-right-from-square"
+                        className="text-xs text-crimson-400"
+                      />
                     </a>
                   ))}
                 </div>

@@ -30,9 +30,9 @@ body {
   color: #fafafa;
 }
 
-/* Custom Cinema Scrollbar */
+/* Minimal Dark Scrollbar */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
 }
 
 ::-webkit-scrollbar-track {
@@ -40,81 +40,29 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2b080e;
+  background: #27272a;
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #d90429;
-}
-
-/* Lightweight Subtle Analog 35mm Film Grain (no full-screen blend pass) */
-.film-grain {
-  background-image: radial-gradient(rgba(255, 255, 255, 0.032) 1px, transparent 0);
-  background-size: 3px 3px;
-}
-
-/* GPU-free Ambient Crimson Glow using pure CSS radial-gradient instead of blur-[130px] */
-.ambient-crimson-glow {
-  background: radial-gradient(
-    ellipse at center,
-    rgba(217, 4, 41, 0.16) 0%,
-    rgba(217, 4, 41, 0.06) 42%,
-    transparent 72%
-  );
-}
-
-.ambient-crimson-glow-soft {
-  background: radial-gradient(
-    ellipse at center,
-    rgba(164, 3, 31, 0.15) 0%,
-    rgba(164, 3, 31, 0.05) 45%,
-    transparent 72%
-  );
+  background: #ef233c;
 }
 
 /* Defer off-screen layout & paint for below-the-fold sections */
 .cinema-section-defer {
   content-visibility: auto;
-  contain-intrinsic-size: auto 760px;
-}
-
-/* Repeating Film Sprocket Holes */
-.film-sprockets-x {
-  background-image: repeating-linear-gradient(
-    90deg,
-    transparent 0px,
-    transparent 10px,
-    rgba(255, 255, 255, 0.16) 10px,
-    rgba(255, 255, 255, 0.16) 24px,
-    transparent 24px,
-    transparent 36px
-  );
-}
-
-.film-sprockets-x-red {
-  background-image: repeating-linear-gradient(
-    90deg,
-    transparent 0px,
-    transparent 10px,
-    rgba(217, 4, 41, 0.45) 10px,
-    rgba(217, 4, 41, 0.45) 24px,
-    transparent 24px,
-    transparent 36px
-  );
+  contain-intrinsic-size: auto 680px;
 }
 
 .crimson-glow-text {
-  text-shadow:
-    0 0 24px rgba(217, 4, 41, 0.45),
-    0 0 60px rgba(217, 4, 41, 0.2);
+  text-shadow: 0 0 32px rgba(217, 4, 41, 0.42);
 }
 
 .cinema-vignette {
   background: radial-gradient(
     ellipse at center,
-    transparent 35%,
-    rgba(6, 6, 8, 0.72) 85%,
+    transparent 38%,
+    rgba(6, 6, 8, 0.72) 86%,
     #060608 100%
   );
 }
