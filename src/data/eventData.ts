@@ -59,6 +59,13 @@ export interface ScheduleDay {
   items: ScheduleItem[];
 }
 
+export interface ScheduleConfig {
+  isBlurred: boolean;
+  blurLabel: string;
+  blurNote: string;
+  days: ScheduleDay[];
+}
+
 export interface FaqItem {
   id: string;
   number: string;
@@ -84,7 +91,8 @@ export interface PartnerBadge {
 export const EVENT_CONFIG: EventConfig = eventJson.event;
 export const RATIONALE_CONTENT: RationaleContent = eventJson.rationale;
 export const PARTNER_BADGES: PartnerBadge[] = eventJson.partners;
-export const SCHEDULE_DAYS: ScheduleDay[] = scheduleJson as ScheduleDay[];
+export const SCHEDULE_CONFIG: ScheduleConfig = scheduleJson as ScheduleConfig;
+export const SCHEDULE_DAYS: ScheduleDay[] = SCHEDULE_CONFIG.days;
 export const FAQ_ITEMS: FaqItem[] = faqJson;
 export const SOCIAL_LINKS: SocialLink[] = contactJson as SocialLink[];
 

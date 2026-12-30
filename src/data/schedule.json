@@ -1,173 +1,178 @@
-[
-  {
-    "id": "day1",
-    "dayLabel": "DAY 01",
-    "reelCode": "REEL A // PUBLIC & CINEMA",
-    "dateThai": "วันที่ 24 กุมภาพันธ์ 2570",
-    "dateShort": "24 ก.พ. 2570",
-    "venue": "หอประชุมใหญ่ มหาวิทยาลัยเกษตรศาสตร์",
-    "themeNote": "สื่อสาธารณะ เสียงของประชาชน และตำนานหนังไทย",
-    "items": [
-      {
-        "id": "d1-1",
-        "time": "16.00 - 16.30 น.",
-        "title": "ลงทะเบียน",
-        "type": "special"
-      },
-      {
-        "id": "d1-2",
-        "time": "16.30 - 16.40 น.",
-        "title": "พิธีเปิดกิจกรรม",
-        "type": "special"
-      },
-      {
-        "id": "d1-3",
-        "time": "16.40 - 17.00 น.",
-        "title": "เวทีเสวนา เรื่อง “สื่อสาธารณะเพื่อประชาชน”",
-        "speaker": "โดย ThaiPBS",
-        "type": "talk"
-      },
-      {
-        "id": "d1-4",
-        "time": "17.00 - 17.30 น.",
-        "title": "รับชมเนื้อหาจาก ThaiPBS",
-        "speaker": "ThaiPBS",
-        "type": "screening"
-      },
-      {
-        "id": "d1-5",
-        "time": "17.30 - 18.00 น.",
-        "title": "เวทีเสวนา เรื่อง “Stand up for the people”",
-        "speaker": "โดย The Standard",
-        "type": "talk"
-      },
-      {
-        "id": "d1-6",
-        "time": "18.00 – 18.30 น.",
-        "title": "รับชมเนื้อหาจาก The Standard",
-        "speaker": "The Standard",
-        "type": "screening"
-      },
-      {
-        "id": "d1-7",
-        "time": "18.30 – 18.40 น.",
-        "title": "พักเบรก",
-        "type": "break"
-      },
-      {
-        "id": "d1-8",
-        "time": "18.40 - 19.00 น.",
-        "title": "เวทีเสวนา เรื่อง “ครูบ้านนอก”",
-        "speaker": "โดย น้าสืบ-กูรูหนัง(ไทย)",
-        "type": "talk",
-        "highlight": true
-      },
-      {
-        "id": "d1-9",
-        "time": "19.00 – 21.00 น.",
-        "title": "รับชมภาพยนตร์เรื่อง “ครูบ้านนอก”",
-        "subtitle": "รอบฉายพิเศษบนจอใหญ่ หอประชุมใหญ่ มก.",
-        "type": "screening",
-        "highlight": true
-      }
-    ]
-  },
-  {
-    "id": "day2",
-    "dayLabel": "DAY 02",
-    "reelCode": "REEL B // GEN Z, STORIES & KU",
-    "dateThai": "วันที่ 25 กุมภาพันธ์ 2570",
-    "dateShort": "25 ก.พ. 2570",
-    "venue": "หอประชุมใหญ่ มหาวิทยาลัยเกษตรศาสตร์",
-    "themeNote": "เรื่องเล่าความเชื่อ สื่อยุคใหม่ ดนตรี และสารคดีรั้วนนทรี",
-    "items": [
-      {
-        "id": "d2-1",
-        "time": "16.00 - 16.30 น.",
-        "title": "ลงทะเบียน",
-        "type": "special"
-      },
-      {
-        "id": "d2-2",
-        "time": "16.30 - 16.40 น.",
-        "title": "พิธีเปิดกิจกรรม",
-        "type": "special"
-      },
-      {
-        "id": "d2-3",
-        "time": "16.40 - 17.00 น.",
-        "title": "“ความเชื่อผ่านเรื่องเล่า”",
-        "speaker": "โดย The Ghost Studio",
-        "type": "talk"
-      },
-      {
-        "id": "d2-4",
-        "time": "17.00 - 17.30 น.",
-        "title": "รับชมเนื้อหาจาก The Ghost Studio",
-        "speaker": "The Ghost Studio",
-        "type": "screening"
-      },
-      {
-        "id": "d2-5",
-        "time": "17.30 - 17.50 น.",
-        "title": "“สื่อยุคใหม่โดนใจ GenZ”",
-        "speaker": "โดย โครตคูล",
-        "type": "talk"
-      },
-      {
-        "id": "d2-6",
-        "time": "17.50 – 18.20 น.",
-        "title": "รับชมเนื้อหาจาก โครตคูล",
-        "speaker": "โครตคูล",
-        "type": "screening"
-      },
-      {
-        "id": "d2-7",
-        "time": "18.20 – 18.40 น.",
-        "title": "พักเบรก",
-        "type": "break"
-      },
-      {
-        "id": "d2-8",
-        "time": "18.40 – 18.50 น.",
-        "title": "การแสดงดนตรีผสมผสานผ่านบทเพลง “แสงดาว”",
-        "speaker": "นิสิตอีสาน / KU Band / KU Chorus",
-        "type": "performance",
-        "highlight": true
-      },
-      {
-        "id": "d2-9",
-        "time": "18.50 - 19.10 น.",
-        "title": "เวทีเสวนา เรื่อง “The Ghost Philosophy”",
-        "type": "talk"
-      },
-      {
-        "id": "d2-10",
-        "time": "19.10 - 19.40 น.",
-        "title": "รับชมภาพยนตร์สั้นจากภาควิชานิเทศศาสตร์",
-        "speaker": "ภาควิชานิเทศศาสตร์",
-        "type": "screening"
-      },
-      {
-        "id": "d2-11",
-        "time": "19.40 - 20.00 น.",
-        "title": "เวทีเสวนา เรื่อง “สื่อและกิจกรรมภายในรั้วมหาวิทยาลัย”",
-        "type": "talk"
-      },
-      {
-        "id": "d2-12",
-        "time": "20.00 - 20.40 น.",
-        "title": "รับชมสารคดีมหาวิทยาลัยเกษตรศาสตร์ ครั้งที่ 1 ค่ายอาสา (พัฒนาชนบท)",
-        "subtitle": "World Premiere — บันทึกเรื่องจริงจากรั้วมหาวิทยาลัยเกษตรศาสตร์",
-        "type": "screening",
-        "highlight": true
-      },
-      {
-        "id": "d2-13",
-        "time": "20.40 - 21.00 น.",
-        "title": "กล่าวขอบคุณและถ่ายรูปร่วมกัน",
-        "type": "special"
-      }
-    ]
-  }
-]
+{
+  "isBlurred": true,
+  "blurLabel": "อยู่ระหว่างการพิจารณา",
+  "blurNote": "กำหนดการอาจมีการเปลี่ยนแปลง ติดตามประกาศอย่างเป็นทางการได้เร็วๆ นี้",
+  "days": [
+    {
+      "id": "day1",
+      "dayLabel": "DAY 01",
+      "reelCode": "REEL A // PUBLIC & CINEMA",
+      "dateThai": "วันที่ 24 กุมภาพันธ์ 2570",
+      "dateShort": "24 ก.พ. 2570",
+      "venue": "หอประชุมใหญ่ มหาวิทยาลัยเกษตรศาสตร์",
+      "themeNote": "สื่อสาธารณะ เสียงของประชาชน และตำนานหนังไทย",
+      "items": [
+        {
+          "id": "d1-1",
+          "time": "16.00 - 16.30 น.",
+          "title": "ลงทะเบียน",
+          "type": "special"
+        },
+        {
+          "id": "d1-2",
+          "time": "16.30 - 16.40 น.",
+          "title": "พิธีเปิดกิจกรรม",
+          "type": "special"
+        },
+        {
+          "id": "d1-3",
+          "time": "16.40 - 17.00 น.",
+          "title": "เวทีเสวนา เรื่อง “สื่อสาธารณะเพื่อประชาชน”",
+          "speaker": "โดย ThaiPBS",
+          "type": "talk"
+        },
+        {
+          "id": "d1-4",
+          "time": "17.00 - 17.30 น.",
+          "title": "รับชมเนื้อหาจาก ThaiPBS",
+          "speaker": "ThaiPBS",
+          "type": "screening"
+        },
+        {
+          "id": "d1-5",
+          "time": "17.30 - 18.00 น.",
+          "title": "เวทีเสวนา เรื่อง “Stand up for the people”",
+          "speaker": "โดย The Standard",
+          "type": "talk"
+        },
+        {
+          "id": "d1-6",
+          "time": "18.00 – 18.30 น.",
+          "title": "รับชมเนื้อหาจาก The Standard",
+          "speaker": "The Standard",
+          "type": "screening"
+        },
+        {
+          "id": "d1-7",
+          "time": "18.30 – 18.40 น.",
+          "title": "พักเบรก",
+          "type": "break"
+        },
+        {
+          "id": "d1-8",
+          "time": "18.40 - 19.00 น.",
+          "title": "เวทีเสวนา เรื่อง “ครูบ้านนอก”",
+          "speaker": "โดย น้าสืบ-กูรูหนัง(ไทย)",
+          "type": "talk",
+          "highlight": true
+        },
+        {
+          "id": "d1-9",
+          "time": "19.00 – 21.00 น.",
+          "title": "รับชมภาพยนตร์เรื่อง “ครูบ้านนอก”",
+          "subtitle": "รอบฉายพิเศษบนจอใหญ่ หอประชุมใหญ่ มก.",
+          "type": "screening",
+          "highlight": true
+        }
+      ]
+    },
+    {
+      "id": "day2",
+      "dayLabel": "DAY 02",
+      "reelCode": "REEL B // GEN Z, STORIES & KU",
+      "dateThai": "วันที่ 25 กุมภาพันธ์ 2570",
+      "dateShort": "25 ก.พ. 2570",
+      "venue": "หอประชุมใหญ่ มหาวิทยาลัยเกษตรศาสตร์",
+      "themeNote": "เรื่องเล่าความเชื่อ สื่อยุคใหม่ ดนตรี และสารคดีรั้วนนทรี",
+      "items": [
+        {
+          "id": "d2-1",
+          "time": "16.00 - 16.30 น.",
+          "title": "ลงทะเบียน",
+          "type": "special"
+        },
+        {
+          "id": "d2-2",
+          "time": "16.30 - 16.40 น.",
+          "title": "พิธีเปิดกิจกรรม",
+          "type": "special"
+        },
+        {
+          "id": "d2-3",
+          "time": "16.40 - 17.00 น.",
+          "title": "“ความเชื่อผ่านเรื่องเล่า”",
+          "speaker": "โดย The Ghost Studio",
+          "type": "talk"
+        },
+        {
+          "id": "d2-4",
+          "time": "17.00 - 17.30 น.",
+          "title": "รับชมเนื้อหาจาก The Ghost Studio",
+          "speaker": "The Ghost Studio",
+          "type": "screening"
+        },
+        {
+          "id": "d2-5",
+          "time": "17.30 - 17.50 น.",
+          "title": "“สื่อยุคใหม่โดนใจ GenZ”",
+          "speaker": "โดย โครตคูล",
+          "type": "talk"
+        },
+        {
+          "id": "d2-6",
+          "time": "17.50 – 18.20 น.",
+          "title": "รับชมเนื้อหาจาก โครตคูล",
+          "speaker": "โครตคูล",
+          "type": "screening"
+        },
+        {
+          "id": "d2-7",
+          "time": "18.20 – 18.40 น.",
+          "title": "พักเบรก",
+          "type": "break"
+        },
+        {
+          "id": "d2-8",
+          "time": "18.40 – 18.50 น.",
+          "title": "การแสดงดนตรีผสมผสานผ่านบทเพลง “แสงดาว”",
+          "speaker": "นิสิตอีสาน / KU Band / KU Chorus",
+          "type": "performance",
+          "highlight": true
+        },
+        {
+          "id": "d2-9",
+          "time": "18.50 - 19.10 น.",
+          "title": "เวทีเสวนา เรื่อง “The Ghost Philosophy”",
+          "type": "talk"
+        },
+        {
+          "id": "d2-10",
+          "time": "19.10 - 19.40 น.",
+          "title": "รับชมภาพยนตร์สั้นจากภาควิชานิเทศศาสตร์",
+          "speaker": "ภาควิชานิเทศศาสตร์",
+          "type": "screening"
+        },
+        {
+          "id": "d2-11",
+          "time": "19.40 - 20.00 น.",
+          "title": "เวทีเสวนา เรื่อง “สื่อและกิจกรรมภายในรั้วมหาวิทยาลัย”",
+          "type": "talk"
+        },
+        {
+          "id": "d2-12",
+          "time": "20.00 - 20.40 น.",
+          "title": "รับชมสารคดีมหาวิทยาลัยเกษตรศาสตร์ ครั้งที่ 1 ค่ายอาสา (พัฒนาชนบท)",
+          "subtitle": "World Premiere — บันทึกเรื่องจริงจากรั้วมหาวิทยาลัยเกษตรศาสตร์",
+          "type": "screening",
+          "highlight": true
+        },
+        {
+          "id": "d2-13",
+          "time": "20.40 - 21.00 น.",
+          "title": "กล่าวขอบคุณและถ่ายรูปร่วมกัน",
+          "type": "special"
+        }
+      ]
+    }
+  ]
+}
