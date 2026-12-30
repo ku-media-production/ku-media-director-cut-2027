@@ -4,6 +4,7 @@ import { useRef } from "react";
 import Image from "next/image";
 import { m, useScroll, useTransform } from "framer-motion";
 import { FlaticonIcon } from "./FlaticonIcon";
+import { withBasePath } from "@/lib/basePath";
 import { EVENT_CONFIG } from "@/data/eventData";
 import { CountdownTimer } from "./CountdownTimer";
 import { HandwrittenCircle } from "./HandwritingMarks";
@@ -46,7 +47,7 @@ export function HeroSection({
         aria-hidden="true"
       >
         <Image
-          src="/images/hero-cinema.jpg"
+          src={withBasePath("/images/hero-cinema.jpg")}
           alt="บรรยากาศแสงโปรเจกเตอร์สีแดงในโรงภาพยนตร์ The Director Cut 2027"
           fill
           priority
